@@ -20,6 +20,6 @@ to calling Vertex AI APIs and LLM endpoints. This project builds
 the foundational API interaction skills needed for generative AI 
 development on Google Cloud Platform.
 
-**Start Date:** June 9, 2025
+**Start Date:** Dec 18, 2026
 
 README will be completed as the project is built.
