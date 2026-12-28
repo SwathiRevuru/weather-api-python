@@ -36,7 +36,27 @@ python weather.py "New York"
 ## Sample Output
 
 ```
-(paste your real output here)
+## Sample Output
+
+```
+$ python weather.py Seattle
+
+========================================
+WEATHER REPORT: Seattle, US
+========================================
+Conditions : Scattered Clouds
+Temperature: 8.4 C (feels like 6.0 C)
+Humidity   : 81%
+Wind       : 4.1 m/s
+========================================
+```
+
+Handling an unknown city:
+
+```
+$ python weather.py Notarealcityxyz
+Error: City 'Notarealcityxyz' was not found. Check the spelling.
+```
 ```
 
 ## Error Handling
@@ -56,8 +76,11 @@ The API key is never stored in the code. It is read from the `OPENWEATHER_API_KE
 
 ## What I Learned
 
-- (add one or two real lessons from building this)
-
+- **API keys and activation:** a new API key can take time to activate. While waiting I got an "Invalid API key" error, which taught me to handle HTTP status codes (401, 404, 429) with clear messages instead of letting the script crash.
+- **Environment variables:** I kept the API key out of the code by reading it from the `OPENWEATHER_API_KEY` environment variable and a local `.env` file. The `.env` file is listed in `.gitignore`, so the key never reaches GitHub, and `.env.example` shows others what to set.
+- **Working with JSON:** I learned to navigate nested JSON from a REST API and pull out only the fields I need, with a check for missing fields.
+- **Error handling:** I handled timeouts, connection failures, invalid keys, unknown cities, rate limits, and bad responses, then tested them on purpose (a wrong city, a missing key, and a wrong key).
+- **Running Python from the command line:** I practiced PowerShell, installing dependencies with `pip` and `requirements.txt`, and passing arguments such as a city name to a script.
 ## Future Improvements
 
 - Add a 5-day forecast
