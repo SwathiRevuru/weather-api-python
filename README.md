@@ -32,10 +32,6 @@ python weather.py
 python weather.py Seattle
 python weather.py "New York"
 ```
-
-## Sample Output
-
-```
 ## Sample Output
 
 ```
@@ -56,7 +52,6 @@ Handling an unknown city:
 ```
 $ python weather.py Notarealcityxyz
 Error: City 'Notarealcityxyz' was not found. Check the spelling.
-```
 ```
 
 ## Error Handling
